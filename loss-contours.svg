@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title desc">
+  <title id="title">Abdullah Irfan — AI/ML Developer</title>
+  <desc id="desc">Gradient descent on a quadratic loss surface. A sequence of steps converges toward the minimum of a set of elliptical contours.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.4"><stop stop-color="#091323"/><stop offset="1" stop-color="#102b40"/></linearGradient>
+    <linearGradient id="fade"><stop stop-color="#091323"/><stop offset="0.45" stop-color="#0c1e31"/><stop offset="0.64" stop-color="#0e2437" stop-opacity="0"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#b7e4fc" opacity=".17"/></pattern>
+  </defs>
+  <rect width="1200" height="270" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="270" rx="18" fill="url(#dots)"/>
+  <g transform="translate(963 131) rotate(-19)">
+    <g fill="none" stroke="#60c8d8" stroke-width="1.35">
+      <ellipse rx="21" ry="8.08" opacity="0.840"/>
+      <ellipse rx="42" ry="16.15" opacity="0.809"/>
+      <ellipse rx="63" ry="24.23" opacity="0.778"/>
+      <ellipse rx="84" ry="32.31" opacity="0.747"/>
+      <ellipse rx="105" ry="40.38" opacity="0.716"/>
+      <ellipse rx="126" ry="48.46" opacity="0.685"/>
+      <ellipse rx="147" ry="56.54" opacity="0.654"/>
+      <ellipse rx="168" ry="64.62" opacity="0.623"/>
+      <ellipse rx="189" ry="72.69" opacity="0.592"/>
+      <ellipse rx="210" ry="80.77" opacity="0.561"/>
+      <ellipse rx="231" ry="88.85" opacity="0.530"/>
+      <ellipse rx="252" ry="96.92" opacity="0.499"/>
+      <ellipse rx="273" ry="105.00" opacity="0.468"/>
+      <ellipse rx="294" ry="113.08" opacity="0.437"/>
+      <ellipse rx="315" ry="121.15" opacity="0.406"/>
+      <ellipse rx="336" ry="129.23" opacity="0.375"/>
+      <ellipse rx="357" ry="137.31" opacity="0.344"/>
+      <ellipse rx="378" ry="145.38" opacity="0.313"/>
+      <ellipse rx="399" ry="153.46" opacity="0.282"/>
+      <ellipse rx="420" ry="161.54" opacity="0.251"/>
+      <ellipse rx="441" ry="169.62" opacity="0.220"/>
+      <ellipse rx="462" ry="177.69" opacity="0.189"/>
+      <ellipse rx="483" ry="185.77" opacity="0.158"/>
+    </g>
+    <!-- L(x,y) = (x^2 + 6.76 y^2)/2, step size 0.18. -->
+    <g fill="#f7bb75" stroke="#11273a" stroke-width="2">
+      <polyline points="-252.00,-94.00 -206.64,20.38 -169.44,-4.42 -138.94,0.96 -113.93,-0.21 -93.43,0.05 -76.61,-0.01 -62.82,0.00 -51.51,-0.00 -42.24,0.00 -34.64,-0.00 -28.40,0.00 -23.29,-0.00 -19.10,0.00 -15.66,-0.00 -12.84,0.00 -10.53,-0.00 0,0" fill="none" stroke="#fac58b" stroke-width="2.8"/>
+      <circle cx="-252.00" cy="-94.00" r="7"/>
+      <circle cx="-206.64" cy="20.38" r="4.8"/>
+      <circle cx="-169.44" cy="-4.42" r="4.8"/>
+      <circle cx="-138.94" cy="0.96" r="4.8"/>
+      <circle cx="-113.93" cy="-0.21" r="4.8"/>
+      <circle cx="-93.43" cy="0.05" r="4.8"/>
+      <circle cx="-76.61" cy="-0.01" r="4.8"/>
+      <circle cx="-62.82" cy="0.00" r="4.8"/>
+      <circle cx="-51.51" cy="-0.00" r="4.8"/>
+      <circle cx="-42.24" cy="0.00" r="4.8"/>
+      <circle cx="-34.64" cy="-0.00" r="4.8"/>
+      <circle r="8" fill="#f9fcff"/><circle r="14" fill="none" stroke="#e4fdff" stroke-width="1.3"/>
+    </g>
+  </g>
+  <rect width="1200" height="270" rx="18" fill="url(#fade)"/>
+  <g font-family="Verdana, DejaVu Sans, sans-serif">
+    <text x="54" y="71" font-size="20" fill="#82dce2" letter-spacing="3.5">AI/ML DEVELOPER</text>
+    <text x="50" y="151" font-size="69" font-weight="700" letter-spacing="-3" fill="#f5f9ff">Abdullah Irfan</text>
+    <text x="53" y="207" font-size="24" fill="#bfd1e0">Multimodal search  ·  RAG  ·  Machine learning</text>
+  </g>
+</svg>
